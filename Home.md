@@ -18,7 +18,7 @@ results.
   [User guide](http://www.micropik.com/PDF/SG90Servo.pdf) 
 * ISL29125 RGB light sensor 
   [Datasheet](http://www.intersil.com/content/dam/Intersil/documents/isl2/isl29125.pdf) 
-* Laser? 
+* Laser?
   TODO: LINK
 * Part n 
 
