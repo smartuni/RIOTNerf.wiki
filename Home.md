@@ -35,7 +35,6 @@ results.
 
 ## Modules
 * [[Home]]
-  * [[Server]]
+  * [[Game mechanics]]
   * [[IoTs]]
-  * ...
-* Link n
+  * [[Server]]
