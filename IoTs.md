@@ -10,7 +10,7 @@
 
 Note: there is a dedicated main.c for testing the separate functions manually (pHAL folder), simply flash the demo onto the xPro board, make sure to call the 'init' function before each session.
 
-Note2: upon replacing the servo with a different model, make sure to go over the pwm logic and check the range!
+Note2: upon replacing the servo with a different model, make sure to go over the pwm logic and check the range, as the values may differ!
 
 * Target control:
   TODO: further info on this component
