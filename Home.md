@@ -1,6 +1,4 @@
-#RIOTNerf
-
-A distributed lasergun game for multiple players with lots of fun
+#RIOTNerf - A distributed lasergun game for multiple players with lots of fun
 
 ## The Idea in detail
 
@@ -11,7 +9,7 @@ Originally the Idea was to use actual nerfguns, currently project is running wit
 results.
 
 ## Hardware
-
+ The following HW is obligatory, the servo set up may be replaced with a more capable version:  
 * Atmel SAM R21 Xplained Pro x4  
   [User guide](http://www.atmel.com/Images/Atmel-42243-SAMR21-Xplained-Pro_User-Guide.pdf)
 
