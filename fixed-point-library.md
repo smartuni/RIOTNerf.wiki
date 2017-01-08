@@ -383,4 +383,4 @@ Returns true if all the test cases ran successfully; returns false otherwise.
 
 # building the fixed_point test application
 To build the fixed_point test application use
-## make all flash term
+## make all term
