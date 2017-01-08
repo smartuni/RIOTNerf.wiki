@@ -19,7 +19,13 @@ Note2: upon replacing the servo with a different model, make sure to go over the
                       ISL29125_RESOLUTION_16, ISL29125_INTERRUPT_STATUS_RED,
                       ISL29125_INTERRUPT_PERSIST_1, ISL29125_INTERRUPT_CONV_DIS,
                       lower_threshold, higher_threshold)
-  for initializing the isl29125. TODO: More will be added soon....
+  for initializing the isl29125. Using isl29125_init() there are the following options:
+  * Set I2C Pins
+  * Set external interrupt pin
+  * Choose operation mode: 
+    - ISL29125_MODE_R for getting RED value
+    - ISL29125_MODE_G for getting GREEN value
+    - ISL29125_MODE_B for getting BLUE value
   
 
 
