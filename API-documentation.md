@@ -3,11 +3,11 @@ The RIOTNerf project features an API documentation that can be generated using d
 
 # Installing doxygen
 To install doxygen use 
-# sudo apt-get install doxygen-gui
+## sudo apt-get install doxygen-gui
 
 # Launching doxygen
 To launch doxygen you can simply use
-# doxywizard
+## doxywizard
 as the application should be on your path after successful installation.
 
 # Generating the API documentation
