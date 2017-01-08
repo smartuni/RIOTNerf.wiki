@@ -1,10 +1,29 @@
 ## Server side features
-* Something 1
-* Something 2
-* ...
-* Something n
 
-## CoAP
+#HTTP-Server
+
+The HTTP-Server provides the Webpage and implements real-time functionality in controlling the Laser-guns. 
+
+##express.js 
+Web-Framework for NodeJS. Provides Webpage to Browser from our RaspberryPi.  
+
+http://expressjs.com
+##socket.io
+JS Library for bi-directional Communication between Web Clients and Servers. Key and value-inputs are emitted to WebServer and "target-hit" alerts are emitted to Webpage.  
+
+http://socket.io
+
+
+# CoAP-Server
+
+The Coap-Server sends user-input to dedicated RIOT-Boards using following Transport-protocoll.
+
+##node-coap
+Client and server library for CoAP, modelled after the http module.    
+
+https://github.com/mcollina/node-coap
+ 
+##Transport-protocoll
 ### PUT
 - Servo Horizontal single step "/periph/servohstep" values: 0 = left step; 1 = right step; ex: "1"
 - Servo Vertical single step "/periph/servovstep" values: 0 = left step; 1 = right step; ex "0"
