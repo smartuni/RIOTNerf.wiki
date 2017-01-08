@@ -14,7 +14,7 @@ Note2: upon replacing the servo with a different model, make sure to go over the
 
 * Target control:
   This component extends the tests/driver_isl9125 application from the RIOT library for interrupts. 
-  Use isl29125_init(&dev, TEST_ISL29125_I2C, TEST_ISL29125_IRQ_PIN,
+  Use isl29125_init() e.g. isl29125_init(&dev, TEST_ISL29125_I2C, TEST_ISL29125_IRQ_PIN,
                       ISL29125_MODE_R, ISL29125_RANGE_10K,
                       ISL29125_RESOLUTION_16, ISL29125_INTERRUPT_STATUS_RED,
                       ISL29125_INTERRUPT_PERSIST_1, ISL29125_INTERRUPT_CONV_DIS,
@@ -26,7 +26,32 @@ Note2: upon replacing the servo with a different model, make sure to go over the
     - ISL29125_MODE_R for getting RED value
     - ISL29125_MODE_G for getting GREEN value
     - ISL29125_MODE_B for getting BLUE value
+    - ISL29125_MODE_StandBy for getting NO value
+    - ISL29125_Mode_RGB for getting ALL RGB values
+    - ISL29125_MODE_RG for getting RED and GREEN values
+    - ISL29125_MODE_GB for getting GREEN and BLUE values
+  * Set RGB data sensing range
+    - ISL29125_RANGE_10K for range 10,000
+    - ISL29125_RANGE_375 for range 375
+  * Set ADC resolution
+    - ISL29125_RESOLUTION_12 for 12 bit
+    - ISL29125_RESOLUTION_16 for 16 bit
+  * Set interrupt color 
+    - ISL29125_INTERRUPT_STATUS_None
+    - ISL29125_INTERRUPT_STATUS_RED
+    - ISL29125_INTERRUPT_STATUS_GREEN
+    - ISL29125_INTERRUPT_STATUS_BLUE
+  * Set interrupt persist
+    - ISL29125_INTERRUPT_PERSIST_1
+    - ISL29125_INTERRUPT_PERSIST_2
+    - ISL29125_INTERRUPT_PERSIST_4
+    - ISL29125_INTERRUPT_PERSIST_8
+  * Choose RGB conversion done to interrupt control
+    - ISL29125_INTERRUPT_CONV_EN for conversion enabled
+    - ISL29125_INTERRUPT_CONV_EN for conversion disabled
+  * Set lower interrupt threshold
+  * Set higher interrupt threshold
   
-
-
-## Something else
+  Use the Callback function cb() for code to be executed by interrupt. 
+  
+  For further information see isl29125 data sheet. 
