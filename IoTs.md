@@ -13,7 +13,14 @@ Note: there is a dedicated main.c for testing the separate functions manually (p
 Note2: upon replacing the servo with a different model, make sure to go over the pwm logic and check the range, as the values may differ!
 
 * Target control:
-  TODO: further info on this component
+  This component extends the tests/driver_isl9125 application from the RIOT library for interrupts. 
+  Use isl29125_init(&dev, TEST_ISL29125_I2C, TEST_ISL29125_IRQ_PIN,
+                      ISL29125_MODE_R, ISL29125_RANGE_10K,
+                      ISL29125_RESOLUTION_16, ISL29125_INTERRUPT_STATUS_RED,
+                      ISL29125_INTERRUPT_PERSIST_1, ISL29125_INTERRUPT_CONV_DIS,
+                      lower_threshold, higher_threshold)
+  for initializing the isl29125. TODO: More will be added soon....
+  
 
 
 ## Something else
