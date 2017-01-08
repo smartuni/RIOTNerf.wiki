@@ -21,6 +21,11 @@ numbers, such as the samr21-xpro board used throughout the RIOTNerf project.
  - Division of fixed point numbers
 
 # API
+## Documentation
+For the best documentation viewing experience it is recommended to generate the Doxygen documentation.
+See the wiki entry for the Doxygen documentation to figure out how.
+You may also want to view the source code directly.
+
 ## types
  - fp32 : 32bit signed fixed point number
  - fp64 : 64bit signed fixed point number
@@ -377,5 +382,5 @@ This function can be run from anywhere and will run all the tests registered in 
 Returns true if all the test cases ran successfully; returns false otherwise.
 
 # building the fixed_point test application
-To build the fixed_point test application used
+To build the fixed_point test application use
 ## make all flash term
